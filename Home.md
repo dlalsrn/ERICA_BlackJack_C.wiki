@@ -1,1 +1,7 @@
-Welcome to the ERICA_BlackJack_C wiki!
+이 프로젝트는 오픈소스SW 수업 프로젝트입니다.
+
+배열을 기반으로 작성한 블랙잭 코드와 포인터를 기반으로 작성한 블랙잭 코드 2가지 버전이 있습니다.
+
+BlackJack.c - 배열기반
+
+BlackJack-dynamic-ver.c - 포인터 기반
