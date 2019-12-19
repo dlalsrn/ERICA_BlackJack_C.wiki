@@ -2,6 +2,6 @@
 
 배열을 기반으로 작성한 블랙잭 코드와 연결리스트를 기반으로 작성한 블랙잭 코드 2가지 버전이 있습니다.
 
-BlackJack.c - 배열기반
+BlackJack.c - 배열 기반
 
-BlackJack-dynamic-ver.c - 포인터 기반
+BlackJack-dynamic-ver.c - 연결리스트 기반
