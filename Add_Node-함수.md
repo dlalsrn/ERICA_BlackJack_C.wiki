@@ -1,4 +1,4 @@
-`void Add_Node(node* head, Deck card) // 카드를 하나씩 이어주는 함수
+#`void Add_Node(node* head, Deck card) // 카드를 하나씩 이어주는 함수
 {
 	if (head->card.shape == 0) // 아무 카드도 안받은 상태일 때
 	{
